@@ -1,6 +1,6 @@
 # Welcome to The Tech Between! 👋
 
-My name's Riley and I'm in my first year of engineering (as of writing)! I do many related endeavours, such as:
+Interests/Experience:
 
 - ⚙️ Hardware - ESP32, Arduino, microcontrollers
 - 💻 Software - Programs, websites
